@@ -1,17 +1,21 @@
 package com.sport.controller.common;
 
+import java.io.IOException;
+
 import com.sport.model.Membre;
 import com.sport.model.TypeObjectif;
 import com.sport.model.TypePreference;
 import com.sport.service.MembreService;
+
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.*;
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.DatePicker;
+import javafx.scene.control.Label;
+import javafx.scene.control.TextField;
 import javafx.stage.Stage;
-
-import java.io.IOException;
 
 public class RegisterMemberController {
 
@@ -35,7 +39,7 @@ public class RegisterMemberController {
     /**
      * Méthode appelée par l'écran précédent pour passer les infos.
      */
-    public void initData(Membre membrePartiel) {
+    public void initData(Membre membrePartiel) { // recevoir l'objet Membre apartir du RegisterController partiel et le stocker .
         this.membreEnCours = membrePartiel;
     }
 

@@ -4,5 +4,6 @@ public enum TypeCours {
     YOGA,
     MUSCULATION,
     CARDIO,
-    PILATES
+    PILATES,
+    NATATION
 }

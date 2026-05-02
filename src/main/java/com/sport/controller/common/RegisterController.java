@@ -5,7 +5,6 @@ import java.net.URL;
 
 import com.sport.model.Coach;
 import com.sport.model.Membre;
-// AuthService n'est plus nécessaire ici !
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -74,7 +73,7 @@ public class RegisterController {
             membreTemp.setEmail(email);
             membreTemp.setMotDePasse(pwd);
 
-            // Passage de données
+            // Passage de données vers l'étape 2 RegisterMemberController  ou RegisterCoachController(C'est ici que ça connecte avec votre nouveau code)
             RegisterMemberController controller = loader.getController();
             if (controller != null) {
                 controller.initData(membreTemp);
